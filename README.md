@@ -7,8 +7,8 @@ here is implemented in this repo and covered by a test that runs in CI.
 
 ## Honest count
 
-- **50 distinct problems** are implemented and tested in Python in this repo.
-- **12 of those problems** are also implemented in C++ (62 implementations total).
+- **60 distinct problems** are implemented and tested in Python in this repo.
+- **12 of those problems** are also implemented in C++ (72 implementations total).
 - My LeetCode profile showed **14 solved** when this repo was started
   (December 2026). This repo is my structured practice and revision system
   for growing that number — it is not a claim of 250+ LeetCode solves.
@@ -28,7 +28,9 @@ here is implemented in this repo and covered by a test that runs in CI.
 | Trees (DFS / BFS / BST) | 5 | `python/dsa/trees.py` |
 | Graphs (BFS / DFS / topo / Dijkstra) | 4 | `python/dsa/graphs.py` |
 | DP basics | 5 | `python/dsa/dp.py` |
-| **Total** | **50** | |
+| Heap / priority queue | 5 | `python/dsa/heap.py` |
+| Linked list | 5 | `python/dsa/linked_list.py` |
+| **Total** | **60** | |
 
 C++ versions of 12 core problems live in `cpp/` (arrays/hash map,
 sliding window/stack, binary search/two pointers, DP/intervals),

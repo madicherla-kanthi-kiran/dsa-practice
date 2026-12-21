@@ -19,6 +19,11 @@ Quick triggers for choosing a pattern before writing code.
 - **Graphs** — BFS for shortest path in unweighted graphs, DFS for
   components/reachability, Kahn's algorithm for ordering with
   prerequisites, Dijkstra (heap) for non-negative weighted paths.
+- **Heap** — "k-th / top-k / merge k sorted / streaming median":
+  keep a size-k min-heap for k-th largest, two heaps for a running
+  median, heap of heads to merge sorted lists.
+- **Linked list** — dummy head when the head may change, fast/slow
+  pointers for cycle/middle/nth-from-end, reverse by rewiring `next`.
 - **DP basics** — overlapping subproblems: define the state in one
   sentence, write the recurrence, then decide if only the last
   row/value needs to be kept.
