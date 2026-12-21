@@ -1,5 +1,6 @@
 # DSA Practice — Madicherla Kanthi Kiran
 
+[![CI](https://github.com/madicherla-kanthi-kiran/dsa-practice/actions/workflows/ci.yml/badge.svg)](https://github.com/madicherla-kanthi-kiran/dsa-practice/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 A growing, tested practice repository for data structures and algorithms,
 organised by pattern instead of by random problem number. Every solution
 here is implemented in this repo and covered by a test that runs in CI.
