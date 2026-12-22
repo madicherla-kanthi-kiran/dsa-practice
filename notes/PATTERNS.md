@@ -31,6 +31,16 @@ Quick triggers for choosing a pattern before writing code.
   "everything except i", sort-then-sweep for intervals, KMP when a
   naive substring search would repeat comparisons.
 
+- **Backtracking** — "all combinations/permutations/valid arrangements":
+  choose, explore, undo. Prune with a condition before recursing
+  (e.g. never close more brackets than opened).
+- **Greedy** — sort by the right key (usually end time), take the safe
+  choice, and be able to say why no later choice beats it.
+- **Bits** — XOR cancels pairs (`x ^ x = 0`); `n & (n-1)` clears the
+  lowest set bit.
+- **Matrix** — spiral = four shrinking boundaries; rotate = transpose
+  then reverse each row.
+
 ## Complexity reminders
 
 - Sorting first costs O(n log n) but often turns O(n^2) into O(n).

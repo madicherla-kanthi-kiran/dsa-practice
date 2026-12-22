@@ -7,8 +7,8 @@ here is implemented in this repo and covered by a test that runs in CI.
 
 ## Honest count
 
-- **60 distinct problems** are implemented and tested in Python in this repo.
-- **12 of those problems** are also implemented in C++ (72 implementations total).
+- **75 distinct problems** are implemented and tested in Python in this repo.
+- **15 of those problems** are also implemented in C++ (90 implementations total).
 - My LeetCode profile showed **14 solved** when this repo was started
   (December 2026). This repo is my structured practice and revision system
   for growing that number — it is not a claim of 250+ LeetCode solves.
@@ -30,10 +30,14 @@ here is implemented in this repo and covered by a test that runs in CI.
 | DP basics | 5 | `python/dsa/dp.py` |
 | Heap / priority queue | 5 | `python/dsa/heap.py` |
 | Linked list | 5 | `python/dsa/linked_list.py` |
-| **Total** | **60** | |
+| Backtracking | 5 | `python/dsa/backtracking.py` |
+| Greedy | 5 | `python/dsa/greedy.py` |
+| Bits / matrix | 5 | `python/dsa/bits_matrix.py` |
+| **Total** | **75** | |
 
-C++ versions of 12 core problems live in `cpp/` (arrays/hash map,
-sliding window/stack, binary search/two pointers, DP/intervals),
+C++ versions of 15 core problems live in `cpp/` (arrays/hash map,
+sliding window/stack, binary search/two pointers, DP/intervals,
+backtracking/greedy/bits),
 each file carrying its own `assert`-based tests in `main()`.
 
 ## How I practise with this repo
